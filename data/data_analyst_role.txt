@@ -1,0 +1,67 @@
+JOB DESCRIPTION: JUNIOR DATA ANALYST AT NORTHSTAR MOBILITY
+
+COMPANY OVERVIEW
+
+Northstar Mobility is a fictional technology company that develops digital transportation and urban mobility products. The analytics team supports product, operations, customer experience, and executive decision-making.
+
+ROLE OVERVIEW
+
+The Junior Data Analyst will transform operational and customer data into reports, dashboards, and actionable insights. The analyst will work with business stakeholders to understand their questions, define relevant metrics, and communicate findings clearly.
+
+CORE RESPONSIBILITIES
+
+The analyst will extract, clean, validate, and analyze data from multiple sources. Responsibilities include investigating data quality issues, identifying trends, preparing recurring reports, and supporting ad hoc analysis requests.
+
+The analyst will develop and maintain Power BI dashboards used by operations and customer experience teams. Dashboards should include clear KPI definitions, useful filters, consistent calculations, and appropriate visualizations.
+
+The analyst will write SQL queries to combine customer, transaction, product, and operational tables. Common tasks include joins, aggregations, common table expressions, date calculations, and conditional logic.
+
+The analyst will use Python for data cleaning, exploratory analysis, repetitive reporting tasks, and larger datasets that are difficult to manage in spreadsheets.
+
+The analyst will document data sources, metric definitions, assumptions, and analytical limitations. Findings must be presented in language that non-technical stakeholders can understand.
+
+REQUIRED QUALIFICATIONS
+
+Candidates must have practical SQL knowledge, including joins, grouping, filtering, subqueries, and common table expressions.
+
+Candidates must have experience with at least one business intelligence or visualization tool. Power BI is strongly preferred, but relevant Tableau or Looker Studio experience may also be considered.
+
+Candidates must understand data cleaning, data validation, exploratory data analysis, and basic descriptive statistics.
+
+Candidates must be able to communicate analytical findings clearly in written and spoken English.
+
+Candidates must demonstrate attention to detail and the ability to identify inconsistent, incomplete, or unexpected data.
+
+PREFERRED QUALIFICATIONS
+
+Experience using Python and pandas is preferred.
+
+Experience analyzing customer service, product, transportation, marketplace, or e-commerce data is considered an advantage.
+
+Knowledge of DAX, data modeling, Git, A/B testing, or basic machine learning is beneficial but not mandatory.
+
+Previous professional experience with large-scale cloud data warehouses is helpful but is not a strict requirement for this junior role.
+
+TOOLS AND TECHNOLOGIES
+
+The analytics team primarily uses SQL, Google BigQuery, Power BI, Microsoft Excel, Python, pandas, GitHub, and Jira.
+
+Some projects may involve Google Sheets, Looker Studio, and experimentation analysis.
+
+SUCCESS METRICS
+
+Success during the first three months includes understanding the company’s core metrics, delivering accurate weekly reports, resolving data quality issues, and completing a supervised dashboard improvement.
+
+By the end of six months, the analyst should independently handle common reporting requests, communicate findings to stakeholders, and contribute to at least one cross-functional analytics project.
+
+INTERVIEW PROCESS
+
+The interview process includes an introductory recruiter interview, a discussion with the analytics manager, and a short technical case study.
+
+The technical case study evaluates SQL reasoning, data cleaning decisions, metric selection, chart interpretation, and the candidate’s ability to explain conclusions.
+
+WORKING CONDITIONS
+
+This is a full-time hybrid position. Employees work from the office two days per week and remotely for the remaining days.
+
+The company provides onboarding support and weekly mentorship during the employee’s first three months.

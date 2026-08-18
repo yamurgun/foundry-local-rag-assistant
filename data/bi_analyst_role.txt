@@ -1,0 +1,73 @@
+JOB DESCRIPTION: BUSINESS INTELLIGENCE ANALYST AT ARCADIA RETAIL
+
+COMPANY OVERVIEW
+
+Arcadia Retail is a fictional international e-commerce and retail company. Its Business Intelligence team creates standardized reporting systems for sales, finance, inventory, marketing, and senior management.
+
+ROLE OVERVIEW
+
+The Business Intelligence Analyst will design scalable dashboards, maintain reporting data models, and improve access to reliable business information.
+
+This role requires stronger Power BI, DAX, data modeling, and reporting automation skills than a general junior data analyst position.
+
+CORE RESPONSIBILITIES
+
+The analyst will gather reporting requirements from business stakeholders and convert them into measurable KPIs, dashboard specifications, and technical data requirements.
+
+The analyst will design and maintain Power BI dashboards for sales performance, inventory efficiency, financial planning, and executive reporting.
+
+The analyst will create DAX measures, calculated columns, date tables, time-intelligence calculations, and reusable metric definitions.
+
+The analyst will build and maintain relationships between fact tables and dimension tables using star-schema data models.
+
+The analyst will write advanced SQL queries to transform and validate data from transactional systems and cloud data warehouses.
+
+The analyst will support scheduled dataset refreshes, investigate refresh failures, and improve reporting automation.
+
+The analyst will perform reconciliation checks to ensure that dashboard values match approved financial and operational sources.
+
+REQUIRED QUALIFICATIONS
+
+Candidates must have at least two years of professional experience in data analytics, reporting, or business intelligence.
+
+Advanced Power BI experience is required, including DAX, Power Query, data modeling, row-level security, drill-through pages, and performance optimization.
+
+Strong SQL knowledge is required. Candidates should be comfortable with complex joins, common table expressions, window functions, data validation, and query optimization.
+
+Candidates must understand dimensional modeling, star schemas, fact tables, dimension tables, data granularity, and relationships.
+
+Candidates must be able to communicate with finance, sales, operations, and senior management stakeholders.
+
+PREFERRED QUALIFICATIONS
+
+Experience with Microsoft Azure, Azure Data Factory, Microsoft Fabric, or another cloud data platform is preferred.
+
+Experience with automated ETL pipelines, data warehouses, deployment processes, and version-controlled BI development is beneficial.
+
+Python knowledge is useful but is not central to the role.
+
+Experience in retail, e-commerce, financial reporting, inventory analytics, or sales analytics is considered an advantage.
+
+TOOLS AND TECHNOLOGIES
+
+The team uses Power BI, DAX, Power Query, SQL Server, Microsoft Fabric, Azure Data Factory, Excel, SharePoint, and Git.
+
+Tableau and Looker Studio are not part of the primary reporting environment.
+
+SUCCESS METRICS
+
+During the first three months, the analyst should understand the existing semantic models, correct dashboard defects, and independently complete a small reporting request.
+
+By the end of six months, the analyst should own at least one business dashboard, improve a recurring reporting process, and reduce manual reporting effort.
+
+INTERVIEW PROCESS
+
+The selection process includes a recruiter interview, a technical Power BI interview, and a practical dashboard case study.
+
+The case study evaluates data modeling, DAX calculations, dashboard design, data validation, and the candidate’s explanation of business decisions.
+
+WORKING CONDITIONS
+
+This is a full-time hybrid role requiring three office days per week.
+
+The role includes onboarding documentation, but candidates are expected to work independently after the initial training period.

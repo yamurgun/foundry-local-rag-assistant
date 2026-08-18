@@ -1,0 +1,273 @@
+DATA ANALYTICS AND BUSINESS INTELLIGENCE SKILLS ROADMAP
+
+PURPOSE OF THIS ROADMAP
+
+This roadmap is designed for early-career analysts preparing for Data Analyst, Business Intelligence Analyst, Reporting Analyst, and Customer Insights Analyst roles.
+
+The roadmap prioritizes employable analytical skills, practical projects, business communication, and evidence of ability rather than collecting large numbers of certificates.
+
+SKILL LEVEL DEFINITIONS
+
+Foundation level means the learner understands the main concepts and can complete guided exercises.
+
+Working level means the learner can complete common tasks independently, recognize typical errors, and explain the result.
+
+Portfolio level means the learner can solve an open-ended problem, document decisions, and present the work to another person.
+
+Professional level requires repeated experience with real stakeholders, changing requirements, production data, deadlines, and business consequences.
+
+A course or certificate alone does not prove professional-level proficiency.
+
+PRIORITY ORDER
+
+The recommended priority for most junior analysts is SQL, spreadsheet analysis, data cleaning, visualization, business metrics, communication, and then Python.
+
+For Business Intelligence roles, Power BI, DAX, Power Query, dimensional modeling, and reporting governance should receive additional attention.
+
+For Customer Insights roles, customer metrics, survey analysis, operational analysis, stakeholder communication, and experimentation should receive additional attention.
+
+Advanced machine learning, cloud engineering, orchestration tools, and large-scale data architecture should not replace strong foundations.
+
+SQL FOUNDATION
+
+Learners should first master SELECT, DISTINCT, WHERE, ORDER BY, LIMIT, aliases, arithmetic expressions, and basic functions.
+
+They should understand data types and how text, numbers, dates, Boolean values, and NULL values behave.
+
+Practice should include filtering with multiple conditions, using IN and BETWEEN, searching text patterns, and handling missing values.
+
+SQL AGGREGATION
+
+Learners should use COUNT, COUNT DISTINCT, SUM, AVG, MIN, and MAX.
+
+They should understand GROUP BY and the difference between WHERE and HAVING.
+
+Practice tasks should include calculating monthly order volume, average resolution time, customer counts, category performance, and quality rates.
+
+SQL JOINS
+
+Learners should understand primary keys, foreign keys, uniqueness, and table relationships before writing joins.
+
+They should practice INNER JOIN and LEFT JOIN first, followed by self joins and joining more than two tables.
+
+They should always check row counts before and after a join because non-unique keys can duplicate records and distort metrics.
+
+A portfolio project should explain why a join type was selected and how the result was validated.
+
+INTERMEDIATE SQL
+
+Learners should practice CASE expressions, subqueries, common table expressions, date functions, text functions, and conditional aggregation.
+
+They should solve business questions requiring multiple steps rather than isolated syntax exercises.
+
+Examples include identifying delayed orders, grouping customers by behavior, measuring repeat contacts, comparing monthly performance, and calculating conversion rates.
+
+ADVANCED SQL FOR ANALYSTS
+
+Window functions should be learned after joins and aggregation are reliable.
+
+Useful functions include ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD, and cumulative SUM.
+
+Learners should understand partitioning and ordering within a window function.
+
+Query optimization should begin with readable logic, selecting only necessary columns, filtering appropriately, and understanding the effect of joins.
+
+PYTHON FOUNDATION
+
+Analysts should understand variables, lists, dictionaries, conditions, loops, functions, imports, and error messages.
+
+They should know how to create and use a virtual environment and install project dependencies.
+
+Learners should organize code into reusable functions instead of keeping every step in one notebook cell.
+
+PANDAS FOR ANALYSIS
+
+Core pandas skills include reading files, inspecting data, selecting columns, filtering rows, changing data types, handling missing values, and removing duplicates.
+
+Learners should practice groupby, merge, pivot_table, sort_values, apply, map, string operations, and date-time operations.
+
+They should validate transformations by checking row counts, missing values, unique keys, distributions, and sample records.
+
+A good analyst does not assume that code produced the correct result simply because it ran without an error.
+
+DATA CLEANING
+
+Learners should investigate why data is incomplete or inconsistent before selecting a cleaning method.
+
+They should distinguish between true duplicates and multiple valid events belonging to the same customer or transaction.
+
+Cleaning decisions should be documented, reproducible, and appropriate for the business question.
+
+Useful validation checks include acceptable value ranges, category consistency, date order, key uniqueness, missing-value rates, and comparison with trusted totals.
+
+EXPLORATORY DATA ANALYSIS
+
+Exploratory analysis should begin with the business objective and data structure.
+
+Learners should examine distributions, trends, missingness, unusual values, relationships, and meaningful segments.
+
+Charts should support investigation rather than being created only for decoration.
+
+Exploratory findings should be separated from confirmed causal conclusions.
+
+STATISTICS FOR ANALYSTS
+
+Learners should understand mean, median, mode, percentiles, variance, standard deviation, distributions, sampling, and confidence intervals.
+
+They should understand that averages can hide important segment differences and may be distorted by extreme values.
+
+Correlation does not prove causation. Statistical significance does not automatically mean business importance.
+
+Before using a test, learners should understand the question, assumptions, sample, comparison groups, and interpretation.
+
+A/B TESTING FOUNDATION
+
+Learners should define a hypothesis, primary metric, comparison groups, sample requirements, test duration, and decision rule before evaluating results.
+
+They should understand control and treatment groups, random assignment, conversion rate, uplift, confidence, and common experiment risks.
+
+They should avoid selecting a winning metric after seeing the results or stopping a test only because a desirable pattern appears early.
+
+POWER BI FOUNDATION
+
+Learners should connect to data, inspect column types, create basic visuals, add filters, and design readable report pages.
+
+They should understand the separate roles of Power Query, the data model, DAX, and report visuals.
+
+A dashboard should be designed for a specific user and decision rather than showing every available metric.
+
+POWER QUERY
+
+Power Query skills should include changing types, filtering, replacing values, splitting and merging columns, grouping, pivoting, unpivoting, and combining files.
+
+Learners should understand applied steps and build transformations that can be refreshed.
+
+They should avoid performing manual spreadsheet corrections that cannot be reproduced during the next refresh.
+
+DATA MODELING
+
+Learners should understand granularity before creating relationships.
+
+They should learn the difference between fact tables and dimension tables and understand why star schemas are useful.
+
+Important concepts include one-to-many relationships, filter direction, date tables, unique dimension keys, and avoiding ambiguous relationships.
+
+A model should use clear table and field names and hide technical columns that report users do not need.
+
+DAX FOUNDATION
+
+Learners should begin with measures such as SUM, COUNTROWS, DISTINCTCOUNT, DIVIDE, and simple CALCULATE expressions.
+
+They should understand row context and filter context before attempting complex formulas.
+
+They should learn why measures are generally preferred over unnecessary calculated columns for dynamic reporting calculations.
+
+DAX DEVELOPMENT
+
+Useful intermediate topics include CALCULATE, FILTER, ALL, VALUES, SELECTEDVALUE, variables, iterators, and time-intelligence functions.
+
+Learners should build reusable base measures before creating derived measures.
+
+Every DAX result should be validated against a small manual calculation or trusted source.
+
+DASHBOARD DESIGN
+
+A dashboard should communicate the most important information through a clear visual hierarchy.
+
+Key metrics should be easy to locate, related charts should be grouped, and filters should have a clear purpose.
+
+Chart selection should reflect the analytical task. Line charts support trends, bar charts support comparisons, and tables support precise lookup.
+
+Color should be used consistently and should not be the only method of communicating meaning.
+
+Titles should explain what a visual shows, while labels, units, date ranges, and definitions should reduce ambiguity.
+
+EXCEL AND SPREADSHEETS
+
+Analysts should be comfortable with filtering, sorting, tables, conditional formatting, data validation, pivot tables, charts, and common formulas.
+
+Useful functions include XLOOKUP, INDEX and MATCH, IF, SUMIFS, COUNTIFS, text functions, and date functions.
+
+Macro and VBA knowledge can be helpful, but strong data structure and formula skills are more important for most junior analyst positions.
+
+CUSTOMER ANALYTICS
+
+Customer analysts should understand customer satisfaction, response time, resolution rate, repeat contact rate, churn, retention, complaint volume, and quality metrics.
+
+They should know that operational metrics can interact. A lower handling time is not automatically positive if repeat contacts or complaints increase.
+
+Analyses should consider customer segments, channels, products, contact reasons, time periods, and service teams.
+
+Survey results should be interpreted with awareness of response bias, sample size, question wording, and missing responses.
+
+BUSINESS COMMUNICATION
+
+An analytical explanation should begin with the business question and conclusion before describing technical details.
+
+Stakeholders usually need to know what happened, why it matters, what evidence supports the conclusion, and what action is recommended.
+
+Recommendations should state expected benefit, risk, effort, owner, and a metric for evaluating success when possible.
+
+Analysts should communicate uncertainty and limitations without making the analysis sound useless.
+
+PORTFOLIO DEVELOPMENT
+
+A strong junior portfolio should contain approximately three or four well-explained projects rather than many unfinished notebooks.
+
+Each project should include a business problem, data source, cleaning decisions, analysis, findings, limitations, and recommended next steps.
+
+At least one project should demonstrate SQL, one should demonstrate dashboard development, and one should demonstrate Python analysis.
+
+Projects should be understandable to recruiters and hiring managers who may not inspect every line of code.
+
+GITHUB PRACTICES
+
+Repositories should have descriptive names, organized folders, a clear README, dependency instructions, and meaningful commit messages.
+
+Large datasets, environment folders, credentials, database caches, and unnecessary generated files should not be committed.
+
+Learners should practice branches, pull requests, code review, resolving simple conflicts, and explaining project changes through commits.
+
+CAREER EVIDENCE
+
+Candidates should connect each claimed skill to evidence.
+
+Evidence may include a professional task, portfolio project, technical assessment, dashboard, query, documented analysis, or specific business result.
+
+Saying “advanced SQL” without demonstrating joins, CTEs, window functions, and business problem-solving creates credibility risk.
+
+Candidates should use accurate proficiency descriptions and explain what they can currently do independently.
+
+TWELVE-WEEK DEVELOPMENT PLAN
+
+Weeks one and two should focus on SQL foundations, aggregation, joins, and daily query practice.
+
+Weeks three and four should focus on intermediate SQL, data validation, and a small relational analysis project.
+
+Weeks five and six should focus on Power Query, data modeling, dashboard structure, and core DAX measures.
+
+Weeks seven and eight should focus on Python and pandas data cleaning, exploratory analysis, and reusable functions.
+
+Weeks nine and ten should focus on business metrics, statistics, customer analytics, and analytical case studies.
+
+Weeks eleven and twelve should focus on completing one polished end-to-end project, improving GitHub documentation, practicing interviews, and presenting findings.
+
+ROLE-SPECIFIC PRIORITIES
+
+A candidate targeting Junior Data Analyst roles should prioritize practical SQL, data cleaning, exploratory analysis, dashboards, and communication.
+
+A candidate targeting Business Intelligence Analyst roles should prioritize advanced Power BI, DAX, Power Query, dimensional modeling, reporting automation, and stronger SQL.
+
+A candidate targeting Customer Insights Analyst roles should prioritize customer operations knowledge, customer metrics, survey analysis, SQL, dashboards, experimentation, and stakeholder communication.
+
+A candidate should not use the same preparation plan for every role. Development priorities should follow the actual requirements and the candidate’s verified gaps.
+
+PROGRESS EVALUATION
+
+Progress should be evaluated through tasks that produce observable results, not only hours studied.
+
+A learner should periodically solve SQL problems without notes, rebuild a dashboard from raw data, explain a project aloud, and review an unfamiliar dataset.
+
+Skill gaps should be updated after technical assessments, interviews, project reviews, and feedback.
+
+The roadmap should be adjusted when target roles change or when repeated job descriptions reveal a consistent missing requirement.

@@ -1,0 +1,217 @@
+DATA AND BUSINESS INTELLIGENCE INTERVIEW GUIDE
+
+PURPOSE OF THIS GUIDE
+
+This guide helps early-career candidates prepare for Data Analyst, Business Intelligence Analyst, Reporting Analyst, and Customer Insights Analyst interviews.
+
+The guide covers recruiter interviews, technical discussions, SQL questions, dashboard case studies, analytical case exercises, behavioral questions, and final interview preparation.
+
+UNDERSTANDING THE ROLE
+
+Before the interview, candidates should identify the role’s main business purpose rather than focusing only on the list of tools.
+
+A Data Analyst usually cleans data, investigates business questions, identifies trends, creates reports, and communicates findings.
+
+A Business Intelligence Analyst often focuses more heavily on standardized reporting, data models, dashboard governance, DAX, reporting automation, and consistent metric definitions.
+
+A Customer Insights Analyst combines analytical skills with knowledge of customer behavior, service quality, surveys, customer operations, and customer experience metrics.
+
+Candidates should separate required qualifications from preferred qualifications. Missing a preferred qualification does not automatically make a candidate unsuitable, while missing several core requirements may indicate a meaningful skill gap.
+
+COMPANY AND ROLE RESEARCH
+
+Candidates should research the company’s products, customers, business model, competitors, and major business challenges.
+
+They should understand which department owns the position and which teams are likely to use the analyst’s outputs.
+
+A candidate should prepare an answer to the question “Why do you want this role?” that connects the company’s needs with specific experience, skills, or projects.
+
+Generic statements such as “I like data” are not strong enough. A better answer explains which business problems are interesting, which tools are relevant, and why the candidate’s previous experience creates value.
+
+INTRODUCING YOURSELF
+
+A strong self-introduction should last approximately 60 to 90 seconds.
+
+The introduction should briefly cover the candidate’s current professional identity, relevant previous experience, analytical skills, one or two projects, and the reason for applying.
+
+Candidates transitioning from another career should not apologize for their background. They should explain how previous experience contributes transferable skills such as stakeholder communication, operational awareness, leadership, customer understanding, quality control, or problem-solving.
+
+The introduction should be adapted to the role. A Customer Insights interview should emphasize customer operations and behavior, while a Business Intelligence interview should emphasize dashboards, reporting, SQL, Power BI, and metric consistency.
+
+TECHNICAL PROJECT EXPLANATION
+
+Candidates should prepare to explain at least two analytical projects in detail.
+
+A clear project explanation includes the business problem, the dataset, the candidate’s responsibilities, the tools used, the data-cleaning process, the analysis, the main findings, and the limitations.
+
+Candidates should explain why they selected a particular method or visualization rather than simply listing technical actions.
+
+Interviewers may ask what the candidate would improve if more time or better data were available. Candidates should be honest about limitations and propose realistic next steps.
+
+Candidates must be able to distinguish personal contributions from team contributions. They should avoid claiming ownership of work completed primarily by another person.
+
+SQL INTERVIEW PREPARATION
+
+Candidates should review filtering, sorting, aggregation, GROUP BY, HAVING, CASE expressions, joins, subqueries, common table expressions, date functions, and handling of NULL values.
+
+They should understand the difference between INNER JOIN and LEFT JOIN. An INNER JOIN returns matching rows from both tables, while a LEFT JOIN preserves every row from the left table even when no match exists in the right table.
+
+Candidates should understand why joins can unexpectedly increase row counts. This often occurs when the join key is not unique and creates one-to-many or many-to-many matches.
+
+They should be able to explain the difference between WHERE and HAVING. WHERE filters rows before aggregation, while HAVING filters grouped results after aggregation.
+
+Candidates should practice identifying duplicate records, calculating monthly metrics, comparing categories, ranking results, and measuring changes over time.
+
+For more advanced roles, candidates may encounter window functions such as ROW_NUMBER, RANK, LAG, LEAD, and running totals.
+
+When solving a live SQL problem, candidates should first clarify the table structure and desired output. They should explain their reasoning before writing the final query.
+
+POWER BI INTERVIEW PREPARATION
+
+Candidates should understand the difference between Power Query, data modeling, DAX, and report visualization.
+
+Power Query is primarily used to connect to data, clean it, transform it, and prepare it before loading.
+
+The data model defines tables, relationships, filter directions, granularity, and how information is organized.
+
+DAX is used for measures, calculated columns, time-intelligence calculations, and context-dependent business logic.
+
+Candidates should understand the difference between a calculated column and a measure. A calculated column is evaluated for each row and stored in the model, while a measure is calculated dynamically according to the report’s filter context.
+
+Candidates should be able to explain why star-schema models are commonly preferred. A star schema separates measurable events into fact tables and descriptive attributes into dimension tables, improving clarity, reuse, and often performance.
+
+A good dashboard should have a clear purpose, defined users, consistent KPI definitions, useful filters, readable labels, appropriate chart types, and a logical visual hierarchy.
+
+Candidates should avoid using too many colors, unnecessary pie charts, decorative visuals, misleading axes, or excessive information on one page.
+
+BUSINESS METRICS AND KPI QUESTIONS
+
+Candidates should not calculate a metric before confirming its business definition.
+
+For example, customer retention may be calculated differently depending on whether the company measures active users, paying customers, subscriptions, contracts, or repeat purchases.
+
+A useful KPI must connect to a decision or business objective. A metric that looks interesting but cannot support an action may not be a meaningful KPI.
+
+Candidates should ask about the time period, population, exclusions, data source, calculation logic, and expected comparison before reporting a metric.
+
+When two dashboards show different values for the same KPI, the analyst should compare filters, date ranges, data refresh times, join logic, source systems, granularity, and metric definitions.
+
+DATA CLEANING AND QUALITY QUESTIONS
+
+Candidates should explain that data cleaning is not simply deleting missing values.
+
+The appropriate treatment depends on why values are missing, how many records are affected, whether the field is important, and whether removing records would create bias.
+
+Common data-quality problems include duplicate records, inconsistent categories, invalid dates, impossible values, missing identifiers, unexpected row counts, inconsistent units, and outdated data.
+
+Analysts should document cleaning decisions and avoid silently changing source data without a clear rule.
+
+Before presenting results, candidates should perform reasonableness checks, compare totals with trusted sources, inspect unusual distributions, and validate a sample of individual records.
+
+ANALYTICAL CASE STUDIES
+
+An analytical case study usually tests reasoning more than memorized syntax.
+
+Candidates should begin by clarifying the business objective. They should identify the target metric, relevant population, comparison period, available data, and possible limitations.
+
+A useful structure is: define the problem, check the data, select metrics, segment the results, identify patterns, test possible explanations, and recommend next steps.
+
+Candidates should distinguish correlation from causation. Two variables moving together does not prove that one caused the other.
+
+Recommendations should be supported by evidence and should consider cost, risk, implementation effort, and how success will be measured.
+
+If the data is insufficient, the candidate should state what additional information is needed rather than inventing a confident conclusion.
+
+CUSTOMER INSIGHTS CASE STUDIES
+
+Customer Insights candidates should understand customer satisfaction, response time, resolution rate, repeat contact rate, complaint rate, churn, retention, and quality score.
+
+They should consider whether an improvement in one metric could negatively affect another. For example, reducing average handling time too aggressively may reduce service quality or increase repeat contacts.
+
+Customer feedback should be analyzed by meaningful segments such as product, contact reason, channel, customer type, time period, or service team.
+
+When analyzing text feedback, candidates may categorize themes, measure theme frequency, compare sentiment carefully, and review representative examples.
+
+Candidates should remember that survey respondents may not represent the entire customer population. Response bias and small sample sizes should be considered.
+
+A strong recommendation connects a customer problem with a measurable operational or product action.
+
+BEHAVIORAL INTERVIEW QUESTIONS
+
+Behavioral questions should be answered using the STAR structure: Situation, Task, Action, and Result.
+
+The Situation provides necessary context. The Task explains the candidate’s responsibility. The Action describes what the candidate personally did. The Result explains the outcome and lessons learned.
+
+Answers should focus most heavily on the Action section. Interviewers need to understand the candidate’s decisions rather than only the background.
+
+Candidates should prepare examples involving a difficult problem, a mistake, conflicting priorities, teamwork, stakeholder communication, quality improvement, learning a new skill, and working under pressure.
+
+If an example did not produce a perfect result, the candidate can still give a strong answer by explaining what was learned and what would be changed next time.
+
+COMMON BEHAVIORAL QUESTIONS
+
+“Tell me about a time you found an error” evaluates attention to detail, validation habits, communication, and ownership.
+
+“Tell me about a difficult stakeholder” evaluates listening, expectation management, communication, and conflict resolution.
+
+“Tell me about a mistake” evaluates honesty, accountability, corrective action, and learning.
+
+“Tell me about competing priorities” evaluates planning, communication, risk assessment, and time management.
+
+“Tell me about a process you improved” evaluates problem definition, initiative, measurement, and business impact.
+
+Candidates should not present themselves as having no weaknesses, no mistakes, or no conflicts. Unrealistically perfect answers reduce credibility.
+
+QUESTIONS TO ASK THE INTERVIEWER
+
+Candidates should prepare questions that help them evaluate the role and demonstrate serious interest.
+
+Useful questions include: What business decisions will this role support? Which stakeholders use the team’s reports? What would success look like after three or six months? What are the team’s biggest current data challenges?
+
+Candidates may also ask about the data stack, dashboard ownership, data quality processes, mentorship, onboarding, team structure, and typical analytical projects.
+
+Questions should not focus entirely on benefits, leave, or promotion during the first technical conversation, although employment conditions should eventually be clarified.
+
+TECHNICAL ASSESSMENT STRATEGY
+
+Candidates should read every instruction before beginning a technical assessment.
+
+They should confirm the expected deliverables, file formats, deadlines, permitted tools, and whether assumptions should be documented.
+
+The final submission should be easy to review. Files should have clear names, code should be organized, dashboards should have readable labels, and conclusions should be concise.
+
+Candidates should include important assumptions and limitations. They should not hide incomplete analysis behind decorative formatting.
+
+Before submission, candidates should rerun code, refresh dashboards, check formulas, remove unnecessary files, and confirm that links and instructions work.
+
+COMMON INTERVIEW MISTAKES
+
+Candidates often describe tools without explaining the business purpose or outcome.
+
+Another common mistake is giving very long answers that do not directly address the question.
+
+Candidates should not exaggerate proficiency. Claiming advanced SQL, Power BI, machine learning, or cloud experience may lead to deeper questions that reveal the mismatch.
+
+Candidates should avoid criticizing previous employers or colleagues. Difficult experiences can be explained objectively by focusing on the situation, response, and lessons learned.
+
+Candidates should not memorize answers word for word. Over-rehearsed responses may sound unnatural and become difficult to adapt when the question changes.
+
+FINAL PREPARATION CHECKLIST
+
+Review the job description and identify the five most important requirements.
+
+Prepare a 60-to-90-second self-introduction tailored to the role.
+
+Prepare two analytical project explanations and at least five STAR examples.
+
+Review the company, product, business model, and likely stakeholders.
+
+Practice SQL, metric interpretation, chart evaluation, and data-cleaning reasoning.
+
+Prepare thoughtful questions for the interviewer.
+
+Test the camera, microphone, screen-sharing, internet connection, and presentation files before a remote interview.
+
+Bring notes, a copy of the resume, the job description, and relevant project links.
+
+After the interview, record the questions asked, identify weak answers, and send a concise professional thank-you message when appropriate.

@@ -1,0 +1,75 @@
+JOB DESCRIPTION: CUSTOMER INSIGHTS ANALYST AT PULSE DIGITAL
+
+COMPANY OVERVIEW
+
+Pulse Digital is a fictional subscription-based technology company. The Customer Insights team helps product, marketing, and customer operations teams understand user behavior, service quality, satisfaction, and retention.
+
+ROLE OVERVIEW
+
+The Customer Insights Analyst will combine customer interaction data, survey results, product usage metrics, and operational performance indicators to identify opportunities for improving the customer experience.
+
+The role is suitable for an early-career analyst who combines analytical skills with practical customer service or customer operations experience.
+
+CORE RESPONSIBILITIES
+
+The analyst will monitor customer experience metrics such as customer satisfaction, response time, resolution rate, contact volume, repeat contact rate, quality score, and customer retention.
+
+The analyst will analyze customer service conversations, survey feedback, complaint categories, and operational data to identify recurring problems and emerging trends.
+
+The analyst will build dashboards and recurring reports for customer operations managers using Power BI, Looker Studio, Excel, or Google Sheets.
+
+The analyst will use SQL to combine customer, contact, survey, subscription, and product usage tables.
+
+The analyst will use Python when deeper data cleaning, text categorization, exploratory analysis, or statistical testing is required.
+
+The analyst will work with customer operations, product, and quality assurance teams to turn findings into measurable improvement actions.
+
+The analyst will present conclusions to non-technical stakeholders and clearly explain data limitations, assumptions, and recommended next steps.
+
+REQUIRED QUALIFICATIONS
+
+Candidates must have practical experience with data analysis, reporting, customer operations, customer service, quality assurance, or customer experience.
+
+Candidates must have working SQL knowledge, including joins, aggregation, filtering, and date-based analysis.
+
+Candidates must have experience with spreadsheets and at least one dashboard or visualization tool.
+
+Candidates must be able to interpret operational KPIs and explain how they relate to customer experience.
+
+Candidates must demonstrate clear communication, curiosity, attention to detail, and stakeholder management skills.
+
+PREFERRED QUALIFICATIONS
+
+Python and pandas experience is preferred.
+
+Previous experience handling customer contacts, monitoring service quality, or working with customer relationship management systems is strongly preferred.
+
+Experience with Looker Studio, Power BI, Google Sheets, Jira, survey analysis, A/B testing, or text analysis is considered an advantage.
+
+Knowledge of AI-generated content evaluation, prompt testing, or automated customer support systems is beneficial because the company is experimenting with AI-assisted support.
+
+Advanced machine learning, production model deployment, and data engineering experience are not required.
+
+TOOLS AND TECHNOLOGIES
+
+The team uses Google BigQuery, SQL, Power BI, Looker Studio, Google Sheets, Python, pandas, Jira, and an internal customer relationship management platform.
+
+SUCCESS METRICS
+
+During the first three months, the analyst should learn the company’s customer journey, validate recurring reports, and identify at least one meaningful customer experience pattern.
+
+By the end of six months, the analyst should independently maintain customer dashboards, complete an analysis that supports a product or operational improvement, and communicate recommendations to multiple teams.
+
+INTERVIEW PROCESS
+
+The selection process includes a recruiter conversation, an interview with the Customer Insights Manager, and a practical analysis exercise.
+
+The practical exercise includes a small customer dataset and evaluates data cleaning, metric interpretation, chart selection, written communication, and business recommendations.
+
+Candidates may also be asked to describe a situation in which they identified a recurring customer problem or improved an operational process.
+
+WORKING CONDITIONS
+
+This is a full-time hybrid position with two optional office days per week.
+
+The company provides structured onboarding, a dedicated mentor, and access to internal training resources.

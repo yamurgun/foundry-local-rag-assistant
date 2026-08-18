@@ -1,0 +1,107 @@
+CANDIDATE PROFILE: MAYA DEMIR
+
+PROFESSIONAL SUMMARY
+
+Maya Demir is a junior data analyst with experience in customer operations, content quality, reporting, and business intelligence. She is transitioning from customer-focused roles into data analytics and is particularly interested in Data Analyst, Business Intelligence Analyst, Reporting Analyst, and Customer Insights positions.
+
+Maya has professional experience working with high-volume customer interaction data, operational performance metrics, quality assurance processes, and AI-generated content evaluation. She is comfortable translating operational problems into measurable questions and presenting findings to non-technical stakeholders.
+
+EDUCATION AND TRAINING
+
+Maya completed an intensive Data Analytics program covering Python, SQL, data cleaning, exploratory data analysis, statistics, data visualization, and dashboard development.
+
+She later completed a Data Science fundamentals program covering supervised machine learning, feature engineering, model evaluation, regression, classification, and preprocessing techniques.
+
+Maya holds a bachelor’s degree in Hospitality and Business Management. Her degree is not directly related to computer science, but it provided experience in operations, cost control, customer behavior, team coordination, and service quality.
+
+TECHNICAL SKILLS
+
+Maya uses Python for data cleaning, transformation, analysis, and visualization. Her main Python libraries include pandas, NumPy, Matplotlib, Seaborn, Plotly, and Scikit-learn.
+
+Her SQL skills include SELECT statements, filtering, aggregation, joins, common table expressions, subqueries, regular expressions, conditional logic, and date functions. She has mainly worked with Google BigQuery and has introductory PostgreSQL knowledge.
+
+Maya uses Power BI for data modeling, dashboard development, calculated columns, measures, and DAX. She can create interactive reports using filters, slicers, drill-through pages, and KPI cards.
+
+She also has experience with Looker Studio, Google Sheets, Google Forms, Microsoft Excel, Jira, GitHub, Google Colab, and Visual Studio Code.
+
+Her Excel knowledge includes lookup functions, pivot tables, data validation, conditional formatting, charts, formulas, and basic macro usage. She can read and make small modifications to existing macros but is not an advanced VBA developer.
+
+PROFESSIONAL EXPERIENCE: CUSTOMER OPERATIONS
+
+Maya worked as a Customer Service Representative for an international furniture company. She handled approximately 350 customer contacts per week through chat and messaging channels.
+
+She monitored operational metrics such as average handling time, response time, customer satisfaction, contact volume, and quality scores. Her average handling time was approximately 300 seconds, and her quality score was consistently close to 99 percent.
+
+She used Google Sheets, Google Forms, Looker Studio, Jira, and an internal customer relationship management system. She helped organize recurring operational information and supported reporting processes used by team leaders.
+
+PROFESSIONAL EXPERIENCE: AI CONTENT QUALITY
+
+Maya later worked as a Community Safety and AI Content Quality Representative. She reviewed AI-generated outputs for accuracy, policy compliance, safety, and consistency.
+
+She participated in quality assurance cycles, documented recurring model errors, tested model behavior using different prompts, and escalated high-risk or ambiguous cases.
+
+This experience gave her practical knowledge of large language model limitations, including hallucination, inconsistent instruction following, unsafe outputs, and the importance of human review.
+
+LEADERSHIP EXPERIENCE
+
+Before transitioning into technology, Maya worked in the food and hospitality industry for seven years and progressed to a Head Chef position.
+
+As a Head Chef, she managed daily operations, coordinated team schedules, monitored inventory, controlled waste, trained employees, and worked under strict time constraints.
+
+This experience developed her leadership, prioritization, crisis management, communication, and operational decision-making skills.
+
+PROJECT: AIRLINE DELAY ANALYSIS
+
+Maya analyzed historical airline data covering flights between 2009 and 2018. The objective was to identify patterns associated with departure and arrival delays.
+
+She used Python and pandas for data cleaning and feature creation. Created features included departure hour, arrival hour, month, day of week, delay group, and an is_delayed indicator for flights delayed by more than 15 minutes.
+
+She used Power BI to build an interactive dashboard showing delay trends by airline, airport, time period, and delay category.
+
+The project demonstrated her ability to work with time-based data, create business-focused metrics, and communicate operational findings through dashboards.
+
+PROJECT: E-COMMERCE ANALYSIS
+
+Maya analyzed a Brazilian e-commerce dataset containing customer, order, payment, product, seller, and review information.
+
+She joined multiple relational tables, cleaned missing values, analyzed delivery performance, investigated customer review scores, and explored relationships between delivery delays and customer satisfaction.
+
+She used SQL for querying and Python for exploratory data analysis. She also designed an A/B testing scenario to evaluate a possible improvement to the customer experience.
+
+PROJECT: FINANCIAL TIME SERIES
+
+Maya completed a financial time-series project using historical stock data.
+
+She performed date-based indexing, resampling, rolling average calculations, interpolation, and missing-value handling.
+
+The project included visual comparisons of price trends and demonstrated introductory knowledge of time-series analysis. It did not include advanced financial forecasting or production trading models.
+
+COMMUNICATION AND LANGUAGE SKILLS
+
+Maya is a native Turkish speaker and has professional working proficiency in English. She has elementary German knowledge.
+
+She is comfortable explaining analytical findings to non-technical stakeholders and has extensive experience communicating with customers, colleagues, and team leaders.
+
+CAREER PREFERENCES
+
+Maya prefers roles involving data analysis, reporting, dashboard development, customer insights, operational analytics, or business intelligence.
+
+She is interested in positions where she can combine data skills with her previous customer operations and leadership experience.
+
+She prefers entry-level or junior-to-mid-level individual contributor positions. She is not currently targeting senior data engineering, advanced machine learning engineering, or data science research roles.
+
+CURRENT DEVELOPMENT AREAS
+
+Maya needs more professional experience using SQL and Power BI in a dedicated analytics position.
+
+She has limited experience with cloud platforms, automated data pipelines, data warehouses, Tableau, Airflow, and production machine learning systems.
+
+She understands machine learning fundamentals but does not yet have experience deploying models into production.
+
+She can use Git and GitHub for basic version control but still needs practice with collaborative workflows, pull requests, branching strategies, and conflict resolution.
+
+AVAILABILITY AND WORK CONDITIONS
+
+Maya is available for full-time employment. She is open to office-based, hybrid, and remote positions.
+
+She is willing to participate in technical assessments and case studies. She values roles that provide mentorship, clear expectations, and opportunities to develop practical analytics experience.
