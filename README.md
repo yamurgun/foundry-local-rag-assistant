@@ -34,6 +34,20 @@ The included dataset represents a fictional junior analyst named Maya Demir and 
 - Junior Data Analyst
 - Business Intelligence Analyst
 
+## Screenshots
+
+### Grounded Document Q&A
+
+CareerLens retrieves relevant local evidence, generates a grounded answer, and displays the supporting sources.
+
+![CareerLens Document Q&A](assets/document-qa.png)
+
+### Evidence-Based Role Fit Analysis
+
+The deterministic fit engine compares documented candidate evidence with configured role criteria.
+
+![CareerLens Role Fit Analysis](assets/role-fit-analysis.png)
+
 ## Application Sections
 
 ### Document Q&A
