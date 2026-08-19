@@ -12,8 +12,64 @@ EMBEDDING_MODEL_NAME = "qwen3-embedding-0.6b"
 CHAT_MODEL_NAME = "phi-3.5-mini"
 
 
+def choose_relevant_sources(query):
+    query_lower = query.lower()
+
+    sources = {"candidate_profile.txt"}
+    specific_topic_found = False
+
+    if "customer insights" in query_lower:
+        sources.add("customer_insights_role.txt")
+        specific_topic_found = True
+
+    elif (
+        "business intelligence" in query_lower
+        or "bi analyst" in query_lower
+    ):
+        sources.add("bi_analyst_role.txt")
+        specific_topic_found = True
+
+    elif (
+        "junior data analyst" in query_lower
+        or "data analyst" in query_lower
+    ):
+        sources.add("data_analyst_role.txt")
+        specific_topic_found = True
+
+    if "interview" in query_lower:
+        sources.add("interview_guide.txt")
+        specific_topic_found = True
+
+    if any(
+        phrase in query_lower
+        for phrase in [
+            "roadmap",
+            "skill gap",
+            "skills gap",
+            "development plan",
+            "learning plan",
+        ]
+    ):
+        sources.add("skills_roadmap.txt")
+        specific_topic_found = True
+
+    if specific_topic_found:
+        return sources
+
+    return None
+
+
 def retrieve_results(manager, query):
     chunks = load_chunks()
+
+    relevant_sources = choose_relevant_sources(query)
+
+    if relevant_sources:
+        chunks = [
+            chunk
+            for chunk in chunks
+            if chunk["source"] in relevant_sources
+        ]
 
     embedding_model = manager.catalog.get_model(
         EMBEDDING_MODEL_NAME
@@ -24,13 +80,14 @@ def retrieve_results(manager, query):
 
     try:
         client = embedding_model.get_embedding_client()
+
         response = client.generate_embedding(query)
         query_embedding = response.data[0].embedding
 
         return find_general_chunks(
             query_embedding,
             chunks,
-            top_k=6,
+            top_k=8,
         )
 
     finally:
@@ -57,7 +114,20 @@ def generate_answer(manager, query, results):
                 "or company information. Treat each source file as "
                 "independent. If the answer is unsupported, say that "
                 "the information was not found. Answer in the same "
-                "language as the question. Keep the answer concise.\n\n"
+                "language as the question. Keep the answer concise. "
+                "When asked about qualifications or role fit, map "
+                "documented candidate evidence to the role's required "
+                "or preferred qualifications. Mention concrete skills, "
+                "tools, metrics, and experience when supported. "
+                "Do not treat career interests or preferences as proof "
+                "of a qualification. Clearly distinguish required and "
+                "preferred qualifications. Never describe a preferred "
+                "qualification as required. Prioritize direct professional "
+                "experience and concrete evidence over general statements. "
+                "If the question asks only for strengths or strongest "
+                "qualifications, focus on strengths and do not add unrelated "
+                "skill gaps. Clearly distinguish documented strengths from "
+                "missing or developing skills when gaps are requested.\n\n"
                 f"DOCUMENT CONTEXT:\n{context}"
             ),
         },
@@ -114,6 +184,7 @@ def main():
             "sources": [],
             "evidence": [],
         }
+
     else:
         answer = generate_answer(
             manager,
@@ -132,7 +203,10 @@ def main():
             "evidence": [
                 {
                     "source": result["chunk"]["source"],
-                    "score": round(result["score"], 4),
+                    "score": round(
+                        result["score"],
+                        4,
+                    ),
                     "content": result["chunk"]["content"],
                 }
                 for result in results
