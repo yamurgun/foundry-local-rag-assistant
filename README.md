@@ -266,6 +266,63 @@ These values describe configured evidence coverage only. They do not predict rec
 - Exportable career-gap report
 - Multilingual interface support
 
+## Evaluation
+
+CareerLens was evaluated with both automated and manual tests.
+
+The automated test suite currently contains nine checks covering source routing, profile-question routing, fit-engine execution, strongest-role selection, and ranking stability.
+
+Manual evaluation includes:
+
+- Answerable role questions
+- Interview-preparation questions
+- Skill-gap analysis
+- General candidate-profile questions
+- Unsupported-information handling
+- Empty-query validation
+- Offline execution
+- Local response-time observations
+
+See the complete [Evaluation Report](EVALUATION.md) for questions, expected behavior, actual results, sources, timings, and known limitations.
+
+Run the automated evaluation with:
+
+    python -m pytest tests -v
+
+Latest automated result: **9 passed**
+
+## Performance and Offline Behavior
+
+After the required models have been downloaded once, document processing, embedding generation, retrieval, and language-model inference can run locally without a cloud AI API.
+
+Offline execution was verified by disabling the computer's Wi-Fi connection, restarting the application, and generating a new answer from the local knowledge base.
+
+On the test laptop, measured Q&A response times ranged from approximately one to three minutes. The main source of latency is loading the embedding and chat models inside a separate backend process. The deterministic Role Fit Analysis completes in under two seconds.
+
+The first setup and model download require an Internet connection. Later inference can run offline while the models remain available in the local model cache.
+
+## Design Decisions
+
+- SQLite was selected because it provides lightweight, serverless, file-based local storage.
+- Embeddings are stored as JSON-serialized vectors for simplicity and transparency.
+- Section-aware chunking preserves document headings and related content.
+- Role-specific source routing reduces irrelevant retrieval results.
+- A similarity threshold helps prevent unsupported answers.
+- Language-model inference runs in a separate subprocess to avoid Streamlit event-loop conflicts.
+- Role-fit scoring is deterministic so that coverage results remain stable across runs.
+- Fit scores represent documented evidence coverage rather than hiring probability.
+
+## References
+
+CareerLens was developed with guidance from the following Microsoft resources:
+
+- [What is Foundry Local?](https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local)
+- [Get started with Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/get-started)
+- [Tutorial: Build a RAG application](https://learn.microsoft.com/en-us/azure/foundry-local/tutorials/tutorial-build-rag-app)
+- [Generate text embeddings with Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/how-to/how-to-generate-embeddings)
+- [Foundry Local SDK reference](https://learn.microsoft.com/en-us/azure/foundry-local/reference/reference-sdk-current)
+- [Foundry Local architecture overview](https://learn.microsoft.com/en-us/azure/foundry-local/concepts/foundry-local-architecture)
+
 ## Disclaimer
 
 CareerLens is a portfolio and educational project. Its outputs are evidence summaries, not hiring decisions or professional recruitment guarantees.

@@ -18,6 +18,23 @@ def choose_relevant_sources(query):
     sources = {"candidate_profile.txt"}
     specific_topic_found = False
 
+    profile_phrases = [
+        "professional background",
+        "candidate profile",
+        "maya's background",
+        "maya’s background",
+        "maya's experience",
+        "maya’s experience",
+        "summarize maya",
+        "tell me about maya",
+    ]
+
+    if any(
+        phrase in query_lower
+        for phrase in profile_phrases
+    ):
+        specific_topic_found = True
+
     if "customer insights" in query_lower:
         sources.add("customer_insights_role.txt")
         specific_topic_found = True
@@ -58,7 +75,6 @@ def choose_relevant_sources(query):
 
     return None
 
-
 def retrieve_results(manager, query):
     chunks = load_chunks()
 
@@ -71,6 +87,31 @@ def retrieve_results(manager, query):
             if chunk["source"] in relevant_sources
         ]
 
+    query_lower = query.lower()
+    search_query = query
+
+    profile_phrases = [
+        "professional background",
+        "candidate profile",
+        "maya's background",
+        "maya’s background",
+        "maya's experience",
+        "maya’s experience",
+        "summarize maya",
+        "tell me about maya",
+    ]
+
+    if any(
+        phrase in query_lower
+        for phrase in profile_phrases
+    ):
+        search_query = (
+            "Maya professional summary work experience "
+            "customer operations AI content quality "
+            "education training technical skills "
+            "data analytics projects"
+        )
+
     embedding_model = manager.catalog.get_model(
         EMBEDDING_MODEL_NAME
     )
@@ -81,7 +122,7 @@ def retrieve_results(manager, query):
     try:
         client = embedding_model.get_embedding_client()
 
-        response = client.generate_embedding(query)
+        response = client.generate_embedding(search_query)
         query_embedding = response.data[0].embedding
 
         return find_general_chunks(
@@ -92,7 +133,6 @@ def retrieve_results(manager, query):
 
     finally:
         embedding_model.unload()
-
 
 def generate_answer(manager, query, results):
     context = build_context(results)
@@ -124,6 +164,11 @@ def generate_answer(manager, query, results):
                 "preferred qualifications. Never describe a preferred "
                 "qualification as required. Prioritize direct professional "
                 "experience and concrete evidence over general statements. "
+                "If the user asks for a professional background summary, "
+                "describe the candidate's documented work experience, "
+                "education, technical skills, and career transition. "
+                "Do not restructure a background summary as a list of "
+                "requirements, missing skills, or development gaps. "
                 "If the question asks only for strengths or strongest "
                 "qualifications, focus on strengths and do not add unrelated "
                 "skill gaps. Clearly distinguish documented strengths from "

@@ -54,3 +54,12 @@ def test_general_question_has_no_source_filter():
     )
 
     assert sources is None
+
+def test_professional_background_source_routing():
+    sources = choose_relevant_sources(
+        "Summarize Maya's professional background."
+    )
+
+    assert sources == {
+        "candidate_profile.txt",
+    }
