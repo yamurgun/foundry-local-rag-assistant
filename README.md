@@ -4,6 +4,20 @@ CareerLens Local is a privacy-first, locally running RAG assistant for career do
 
 The application combines semantic document retrieval, local language-model inference, deterministic role-fit analysis, and a Streamlit interface.
 
+## Live Demo
+
+[Open the CareerLens Cloud Demo](https://careerlens-local-demo.streamlit.app/)
+
+> **Deployment note:** The public Streamlit application is a lightweight demonstration with prepared examples. The complete CareerLens application runs embeddings, retrieval, SQLite storage, and language-model inference locally on a Windows device using Microsoft Foundry Local.
+
+The cloud demo includes:
+
+- Document-based career Q&A examples
+- Evidence-based role fit analysis
+- Indexed knowledge-base overview
+- Source attribution
+- Unsupported-question handling
+
 ## Features
 
 - Local document question answering
